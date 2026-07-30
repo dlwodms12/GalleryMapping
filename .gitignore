@@ -1,0 +1,23 @@
+# === Visual Studio 2022 임시 파일 및 캐시 ===
+.vs/
+[Dd]ebug/
+[Rr]elease/
+*.suo
+*.user
+*.sln.docstates
+
+# === 파이썬 컴파일 및 캐시 파일 ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# === 운영체제(OS) 생성 파일 ===
+.DS_Store
+Thumbs.db
