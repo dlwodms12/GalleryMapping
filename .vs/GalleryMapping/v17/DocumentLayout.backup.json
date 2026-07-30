@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pdw05\\source\\repos\\GalleryMapping\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{81242D4B-0CCB-4BC8-84A3-639E6167FB28}|GalleryMapping\\GalleryMapping.pyproj|C:\\Users\\pdw05\\source\\repos\\GalleryMapping\\GalleryMapping\\GalleryMapping.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{81242D4B-0CCB-4BC8-84A3-639E6167FB28}|GalleryMapping\\GalleryMapping.pyproj|solutionrelative:GalleryMapping\\GalleryMapping.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GalleryMapping.py",
+              "DocumentMoniker": "C:\\Users\\pdw05\\source\\repos\\GalleryMapping\\GalleryMapping\\GalleryMapping.py",
+              "RelativeDocumentMoniker": "GalleryMapping\\GalleryMapping.py",
+              "ToolTip": "C:\\Users\\pdw05\\source\\repos\\GalleryMapping\\GalleryMapping\\GalleryMapping.py",
+              "RelativeToolTip": "GalleryMapping\\GalleryMapping.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-07-30T11:26:13.345Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
